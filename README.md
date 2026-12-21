@@ -63,7 +63,6 @@ A six-month backend or AI engineering internship, or a fresh-grad SDE1 role, sta
 
 ## Elsewhere
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=abhinavs1920&show_icons=true&hide_border=true&theme=github_dark&count_private=true">
-  <img alt="Abhinav's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abhinavs1920&show_icons=true&hide_border=true&count_private=true">
-</picture>
+<p>
+  <img alt="Abhinav's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abhinavs1920&show_icons=true&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e&count_private=true">
+</p>
