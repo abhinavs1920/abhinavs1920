@@ -57,10 +57,6 @@ Top 10, Flipkart Grid 6.0 · SIH 2025 finalist · LFX 2025 mentee with the Krkn 
 - zitadel [#13324](https://github.com/zitadel/zitadel/pull/13324) - return a validation error when the password is too long
 - opentelemetry-collector-contrib [#54772](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54772) - keep files from other groups when one group matches none
 
-## What I'm looking for
-
-A six-month backend or AI engineering internship, or a fresh-grad SDE1 role, starting January 2027. [Resume](https://drive.google.com/file/d/1NUG7LXV-_Hy2b435tbYrlvrQAVc7SqZ2/view), or mail me at the address above.
-
 ## Elsewhere
 
 <p>
