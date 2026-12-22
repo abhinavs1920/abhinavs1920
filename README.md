@@ -31,6 +31,7 @@ Top 10, Flipkart Grid 6.0 · SIH 2025 finalist · LFX 2025 mentee with the Krkn 
 | --- | --- | --- |
 | Meta · lexical | [#9365](https://github.com/facebook/lexical/pull/9365) | Optional `$disableMenuFor` predicate so auto-embed menus can opt out |
 | AWS · powertools-lambda-python | [#8573](https://github.com/aws-powertools/powertools-lambda-python/pull/8573) | `Depends()` injection in function-based middleware |
+| OpenTelemetry · collector-contrib | [#54772](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54772) | File consumer matcher no longer drops files from other groups when one group matches none |
 | Netflix · dgs-codegen | [#984](https://github.com/Netflix/dgs-codegen/pull/984) | Escaped comparison delimiters in generated JavaDoc |
 | Meta · submitit | [#1824](https://github.com/facebookincubator/submitit/pull/1824), [#1825](https://github.com/facebookincubator/submitit/pull/1825) | LocalExecutor cancellation leaving children running; CommandFunction env replacement |
 | boa (JS engine in Rust) | [#4649](https://github.com/boa-dev/boa/pull/4649), [#4841](https://github.com/boa-dev/boa/pull/4841) | Parser support for `using` / `await using`; monotonic `StdClock` |
@@ -55,7 +56,6 @@ Top 10, Flipkart Grid 6.0 · SIH 2025 finalist · LFX 2025 mentee with the Krkn 
 
 - Netflix · zuul [#2240](https://github.com/Netflix/zuul/pull/2240) - documenting and testing the header validation dependency of framing enforcement
 - zitadel [#13324](https://github.com/zitadel/zitadel/pull/13324) - return a validation error when the password is too long
-- opentelemetry-collector-contrib [#54772](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54772) - keep files from other groups when one group matches none
 
 ## Elsewhere
 
